@@ -1,7 +1,7 @@
 # Escalada da Violência Doméstica em SC: Previsão e Apoio à Decisão com Machine Learning
 
 **Equipe:** José Vítor Tessaro de Bortoli  
-**Disciplina:** Planejamento e Gestão de Projetos (GCS817) — UFFS Campus Chapecó  
+**Disciplina:** Planejamento e Gestão de Projetos (GCS817) - UFFS Campus Chapecó  
 **Aplicação Publicada (Streamlit Cloud):** [Acessar SC Segura ML](https://pgp-violencia-domestica-9g82dfx3xjfhjgnqdog67.streamlit.app)
 
 ---
