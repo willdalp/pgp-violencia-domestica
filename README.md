@@ -86,7 +86,7 @@ pgp-violencia-domestica/
 ├── .github/workflows/   # Integração Contínua (CI) executando pytest automaticamente
 ├── article/             # Artigo científico completo (padrão SBC / LaTeX + PDF final)
 ├── data/                # Base consolidada (21.240 registros válidos, 295 municípios, 39 colunas)
-├── docs/                # Business Model Canvas (v1 e v2), Validação Lean Startup e Apresentação Final
+├── docs/                # Business Model Canvas (v1 e v2) e Validação Lean Startup
 ├── models/              # Artefatos v2 (.joblib) e metadados de auditoria (metrics_sprint4.json)
 ├── notebooks/           # Notebooks do Google Colab (EDA, pré-processamento e benchmark v1/v2)
 ├── src/                 # Scripts auxiliares de processamento
@@ -100,5 +100,5 @@ pgp-violencia-domestica/
 
 ## Artefatos Principais da Entrega Final
 * **Artigo Científico Completo (SBC):** disponível em [`/article`](./article) (incluindo Introdução, Fundamentação, Trabalhos Relacionados, Metodologia, CRISP-ML(Q), Resultados/Discussão/Limitações e Conclusão/Trabalhos Futuros).
-* **Documentação de Gestão e Produto:** Business Model Canvas (`v1` e `v2`), relatório de Validação Lean Startup e slides do Pitch Final em [`/docs`](./docs).
+* **Documentação de Gestão e Produto:** Business Model Canvas (`v1` e `v2`) e relatório de Validação Lean Startup em [`/docs`](./docs).
 * **Fontes de Dados Oficiais:** Secretaria de Estado da Segurança Pública de Santa Catarina ([SSP/SC](https://ssp.sc.gov.br/)) e Instituto Brasileiro de Geografia e Estatística ([IBGE — Censo 2022](https://censo2022.ibge.gov.br/)).
