@@ -53,7 +53,7 @@ Para eliminar vazamento de dados futuros (*data leakage*), todos os modelos fora
 ### 2. Executar a Aplicação Web Localmente (Streamlit)
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/josedebortoli/pgp-violencia-domestica.git
+git clone https://github.com/willdalp/pgp-violencia-domestica.git
 cd pgp-violencia-domestica
 
 # 2. Crie e ative um ambiente virtual
