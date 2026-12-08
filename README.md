@@ -3,7 +3,7 @@
 **Autor:** José Vítor Tessaro de Bortoli  
 **Disciplina:** Planejamento e Gestão de Projetos (GCS817) — UFFS Campus Chapecó  
 **Versão:** `v1.0.0` (Entrega Final)  
-**Aplicação Publicada (Streamlit Cloud):** [Acessar SC Segura ML](https://pgp-violencia-domestica-9g82dfx3xjfhjgnqdog67.streamlit.app)
+**Aplicação Publicada (Streamlit Cloud):** [Acessar SC Segura ML](https://pgp-violencia-domestica-9g82dfx3xjfjhjgnqdog67.streamlit.app/)
 
 ---
 
