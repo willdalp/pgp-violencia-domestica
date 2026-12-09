@@ -15,7 +15,7 @@ import streamlit as st
 # 1. CONFIGURAÇÃO DA PÁGINA
 # ============================================================
 st.set_page_config(
-    page_title="SC Segura ML — Previsão de Escalada (Violência Doméstica)",
+    page_title="SC Segura ML - Previsão de Escalada (Violência Doméstica)",
     page_icon="🚨",
     layout="wide",
 )
